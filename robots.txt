@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://williammmmmmmmmmmmmmmmm.github.io/flight-of-the-bumblebee/sitemap.xml
